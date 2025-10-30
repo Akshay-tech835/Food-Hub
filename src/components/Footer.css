@@ -1,0 +1,286 @@
+
+.footer {
+   background: 
+    linear-gradient(180deg, hsla(0,0%,0%,0.8) 0%, rgba(34,34,34,0.95) 100%), 
+    #11111164;
+  color: #fff;
+  padding: 50px 20px 20px;
+  font-family: Arial, sans-serif;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #ff9800, #ff5722);
+}
+
+/* Grid Container */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: start;
+}
+
+/* Row 2 layout */
+.footer-section.contact { grid-column: 1 / 2; grid-row: 2; }
+.footer-section.upi { grid-column: 2 / 3; grid-row: 2; }
+.footer-section.download-app { grid-column: 3 / 5; grid-row: 2; } /* spans 2 columns */
+.footer-section.newsletter { grid-column: 4 / 5; grid-row: 1; }
+
+/* Sections general */
+.footer-section {
+  transition: all 0.3s ease;
+  padding: 15px;
+  border-radius: 8px;
+  position: relative;
+}
+.footer-section:hover {
+  background: rgba(255,255,255,0.05);
+  box-shadow: 0 8px 20px rgba(255,152,0,0.3), 0 0 10px rgba(255,152,0,0.2);
+  transform: translateY(-2px);
+  z-index: 1;
+}
+
+/* Logo */
+.footer-logo { width: 140px; margin-bottom: 15px; }
+
+/* Section Titles */
+.footer-section h4 { margin-bottom: 12px; color: #ff9800; font-size: 18px; }
+
+/* Links */
+.footer-section ul { list-style: none; padding: 0; }
+.footer-section ul li { margin: 8px 0; }
+.footer-section ul li a {
+  color: #fff; text-decoration: none; position: relative; transition: all 0.3s ease;
+}
+.footer-section ul li a::after {
+  content: ""; position: absolute; width: 0%; height: 2px; bottom: -2px; left: 0;
+  background: linear-gradient(90deg,#ff9800,#ff5722); transition: width 0.3s ease;
+}
+.footer-section ul li a:hover::after { width: 100%; }
+
+/* Contact Links */
+.footer-section p a { color: #ff9800; text-decoration: none; transition: color 0.3s; }
+.footer-section p a:hover { color: #ffb74d; text-decoration: underline; }
+
+/* Social icons */
+
+.footer-social {
+  margin-top: 20px; /* 👈 Adds space above the icons */
+  display: flex;
+   color: #fff;
+  margin-right: 12px;
+  font-size: 22px;
+  gap: 16px;
+  align-items: center;
+  flex-wrap: wrap;
+  transition: all 0.3s ease;
+}
+.footer-social a[aria-label="Facebook"]:hover {
+  color: #1877F2;
+}
+
+.footer-social a[aria-label="Instagram"]:hover {
+  color: #E4405F;
+}
+
+.footer-social a[aria-label="Twitter"]:hover {
+  color: #1DA1F2;
+}
+
+.footer-social a[aria-label="LinkedIn"]:hover {
+  color: #0A66C2;
+}
+
+.footer-social a[aria-label="YouTube"]:hover {
+  color: #FF0000;
+}
+.contact-info p {
+  color: #fff;            /* Default white text */
+  margin-bottom: 10px;    /* Space between rows */
+  font-size: 15px;
+}
+
+.contact-info p a{
+  color: #fff;            /* Default white text */
+
+}
+
+.contact-info a {
+  color: #fff;            /* Email link also white by default */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+
+.contact-info p .contact-ho:hover {
+  color: #ff9800;         /* Orange on hover */
+}
+
+/* Back to Top Button */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 24px;
+  cursor: pointer;  /* 👈 Add this line */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+
+.back-to-top:hover {
+  background: #e64a19;
+}
+
+
+
+/* Fade-in animation */
+.fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+
+/* Newsletter */
+.newsletter-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.newsletter-form input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+}
+.newsletter-form button {
+  padding: 10px 16px;
+  background: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  animation: glowPulse 2.5s infinite;
+}
+.newsletter-form button:hover {
+  background: linear-gradient(90deg,#ff9800,#ff5722);
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(255,152,0,0.4);
+}
+.hover-orange:hover{
+  color: #ff9800;
+
+}
+
+.footer-about-text {
+  line-height: 1.6; /* or try 1.8 for more space */
+  letter-spacing: 0.5px;
+}
+
+/* App badges */
+.download-app .app-links a img {
+  width: 130px;
+  margin-right: 20px;
+  margin-top: 10px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+.download-app .app-links a img:hover {
+  transform: scale(1.05);
+}
+
+.upi .upi-qr {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+
+.upi .upi-icon {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* Bottom bar */
+.footer-bottom {
+  text-align: center;
+  margin-top: 40px;
+  border-top: 1px solid #444;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #bbb;
+}
+
+/* Back to Top Button */
+.back-to-top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  z-index: 1000;
+}
+.back-to-top:hover {
+  background: linear-gradient(90deg,#ff9800,#ff5722);
+  transform: translateY(-2px) scale(1.1);
+}
+
+/* Sticky Chat Support Button */
+.sticky-chat-support {
+  position: fixed;
+  bottom: 100px;
+  right: 30px;
+  z-index: 1000;
+}
+.sticky-chat-support button {
+  background: #ff9800;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 20px;
+  font-size: 18px;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 6px 15px rgba(255, 152, 0, 0.5);
+  transition: background 0.3s ease;
+}
+.sticky-chat-support button:hover {
+  background: linear-gradient(90deg,#ff9800,#ff5722);
+}
+
+/* Glow pulse animation for button */
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 5px #ff9800;
+  }
+  50% {
+    box-shadow: 0 0 20px #ff5722;
+  }
+}

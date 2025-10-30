@@ -1,0 +1,372 @@
+/* Header container */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #ff9800;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 50;
+}
+
+/* Add sticky shadow on scroll */
+.header.scrolled {
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo */
+.header-left img {
+  height: 50px;
+}
+
+/* Center search bar */
+.header-center {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 25px;
+  padding: 6px 16px;
+  border: 1px solid #ddd;
+  flex: 1;
+  max-width: 700px;
+  min-width: 400px;
+  margin: 0 40px 0 60px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: visible;
+  z-index: 10;
+}
+
+/* Location */
+.location-wrapper {
+  position: relative;
+  display: inline-block;
+  z-index: 1000;
+}
+
+.location-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #444;
+  cursor: pointer;
+  max-width: 250px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.location-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 220px;
+  z-index: 2000;
+}
+
+.location-option {
+  padding: 10px 15px;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.location-option:hover {
+  background: #f5f5f5;
+}
+
+.divider {
+  width: 1px;
+  height: 20px;
+  background: #ccc;
+  margin: 0 12px;
+}
+
+/* Search box */
+.search-box {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 200px;
+  position: relative; /* For autocomplete positioning */
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 15px;
+  color: #333;
+  padding: 8px;
+}
+
+/* Search icon */
+.search-icon {
+  color: #888;
+  margin-right: 8px;
+}
+.search-icon:hover{
+  color: #ff6f00;
+}
+
+/* Voice search button */
+.voice-search-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #888;
+  font-size: 18px;
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s ease;
+}
+
+.voice-search-btn:hover {
+  color: #ff6f00;
+}
+
+.clear-wrapper {
+  display: flex;
+  align-items: center;
+  margin-left: 8px; /* space from input */
+}
+
+.divider {
+  width: 1px;
+  height: 20px;
+  background-color: #ccc;
+  margin-right: 6px; /* space between | and × */
+}
+
+.clear-btn {
+  background: transparent;
+  border: none;
+  font-size: 20px; /* bigger, matches mic icon */
+  font-weight: bold;
+  cursor: pointer;
+  color: #555;
+}
+
+.clear-btn:hover {
+  color: #000;
+}
+
+
+.wishlist-link {
+  position: relative;
+  display: inline-block;
+}
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+
+.wishlist-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 2px 6px;
+  pointer-events: none;
+}
+
+
+/* Autocomplete dropdown */
+.autocomplete-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 60px; /* aligns with search input */
+  right: 0;
+  background: white;
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 3000;
+  max-height: 250px;
+  overflow-y: auto;
+  font-size: 15px;
+  margin-top: 4px;
+}
+
+/* Autocomplete items */
+.autocomplete-item {
+  padding: 10px 20px;
+  cursor: pointer;
+  color: #333;
+  transition: background-color 0.15s ease;
+}
+
+.autocomplete-item:hover {
+  background-color: #f5f5f5;
+}
+
+/* Nav + Right icons */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Nav menu */
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav ul li {
+  position: relative;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.nav ul li:hover {
+  text-decoration: underline;
+  color: #fff200;
+}
+
+/* Menu dropdown */
+.menu-popup {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  padding: 5px 0;
+  z-index: 2000;
+  margin-top: 15px;
+}
+
+.menu-popup a {
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  color: #333;
+}
+
+.menu-popup a:hover {
+  background: #f5f5f5;
+}
+
+/* Icons */
+.header-icons {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.icon-container {
+  position: relative;
+  cursor: pointer;
+}
+
+.icon-container .icon {
+  color: white;
+  font-size: 20px;
+  transition: color 0.2s;
+}
+
+.icon-container:hover .icon {
+  color: #fff200;
+}
+
+/* Account dropdown */
+.account-icon {
+  position: relative;
+  cursor: pointer;
+  display: inline-flex;
+  justify-content: center;
+}
+
+.account-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  padding: 5px 0;
+  z-index: 2000;
+  margin-top: 15px;
+}
+
+.account-dropdown button,
+.account-dropdown a {
+  padding: 10px 20px;
+  border: none;
+  background: none;
+  text-align: left;
+  width: 100%;
+  font-weight: bold;
+  cursor: pointer;
+  color: #333;
+}
+
+.account-dropdown button:hover,
+.account-dropdown a:hover {
+  background-color: #f5f5f5;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .header-center {
+    flex: 1 1 200px;
+    margin: 10px 0;
+  }
+  .header-right {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .header.mobile-search-active .header-right,
+  .header.mobile-search-active .nav {
+    display: none;
+  }
+  .header-center {
+    width: 100%;
+    max-width: 100%;
+    order: 0;
+    transition: all 0.3s ease;
+  }
+  .search-box input {
+    width: 100%;
+    font-size: 16px;
+  }
+}

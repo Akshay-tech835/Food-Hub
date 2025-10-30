@@ -1,0 +1,125 @@
+/* Search bar */
+.faq-search {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.faq-search input {
+  width: 80%;
+  max-width: 500px;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.faq-search input:focus {
+  border-color: #e23744;
+  box-shadow: 0 0 6px rgba(226, 55, 68, 0.3);
+}
+
+.no-results {
+  text-align: center;
+  color: #777;
+  margin-top: 20px;
+  font-size: 1rem;
+}
+.faq-container {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 20px;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.faq-container h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #e23744; /* brand red */
+}
+
+.faq-subtitle {
+  margin-bottom: 30px;
+  color: #555;
+}
+
+/* Search bar */
+.faq-search {
+  margin-bottom: 30px;
+}
+
+.faq-search input {
+  width: 100%;
+  max-width: 500px;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.faq-search input:focus {
+  border-color: #e23744;
+  box-shadow: 0 0 6px rgba(226, 55, 68, 0.3);
+}
+
+/* FAQ list styling */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  text-align: left; /* reset for items */
+}
+
+.faq-item {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.faq-item.open {
+  border-color: #e23744;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 15px 20px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.faq-question:hover {
+  background: #f9f9f9;
+}
+
+.faq-question span {
+  font-size: 1.5rem;
+  color: #e23744;
+}
+
+.faq-answer {
+  padding: 0 20px 15px;
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.no-results {
+  text-align: center;
+  color: #777;
+  margin-top: 20px;
+  font-size: 1rem;
+}

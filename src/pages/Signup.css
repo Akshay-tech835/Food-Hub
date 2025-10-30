@@ -1,0 +1,196 @@
+/* Container */
+.auth-container {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 30px 25px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.auth-container h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+/* Form */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  text-align: left;
+}
+
+/* Floating Labels */
+.input-group {
+  position: relative;
+  margin-top: 10px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px 12px 14px 12px;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.3s;
+  background: white;
+}
+
+.input-group input:focus {
+  border-color: #2e7d32;
+}
+
+.input-group label {
+  position: absolute;
+  top: 14px;
+  left: 12px;
+  color: #888;
+  font-size: 1rem;
+  pointer-events: none;
+  transition: 0.3s ease all;
+  background: white;
+  padding: 0 4px;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+  top: -8px;
+  left: 10px;
+  font-size: 0.8rem;
+  color: #2e7d32;
+}
+
+/* Terms Checkbox */
+.terms-checkbox {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.terms-checkbox input {
+  margin-top: 2px;
+}
+
+.terms-checkbox .link {
+  color: #ff4b4b; /* Zomato-like red */
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Buttons */
+.auth-form button[type="submit"] {
+  background: linear-gradient(90deg, #66bb6a, #2e7d32);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 8px;
+}
+
+.auth-form button[type="submit"]:hover {
+  opacity: 0.9;
+}
+
+.btn-google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: white;
+  color: #444;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-google:hover {
+  opacity: 0.9;
+}
+
+.google-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* Divider */
+.divider-sp {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 15px 0;
+  
+  color: #aaa;
+}
+
+.divider-sp::before,
+.divider-sp::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #ddd;
+}
+
+.divider-sp span {
+  margin: 0 10px;
+  font-size: 0.9rem;
+  font-size: 16px;
+  color: #aaa;
+}
+
+
+/* Separator */
+.separator {
+  margin: 20px 0;
+}
+
+.separator hr {
+  border: none;
+  height: 1px;
+  background-color: #ddd;
+  width: 100%;
+}
+
+/* Bottom links */
+.food-sp {
+  text-align: left;
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.switch-link {
+  color: #2e7d32;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.switch-link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .auth-container {
+    margin: 40px 15px;
+    padding: 20px;
+  }
+
+  .auth-container h2 {
+    font-size: 1.5rem;
+  }
+}

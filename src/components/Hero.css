@@ -1,0 +1,64 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 80px 20px;
+  background-color: #fff3e0;
+  text-align: center;
+}
+
+/* Text fade-in + slide-up */
+.hero-text {
+  font-size: 36px;
+  color: #ff9800;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeSlideUp 1s ease forwards;
+}
+
+/* Animate food items */
+.hero-food-items {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+
+.hero-food-item {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeSlideUp 0.8s ease forwards;
+  animation-delay: var(--delay, 0.3s);
+  transition: transform 0.3s ease;
+}
+
+.hero-food-item img {
+  max-width: 200px;
+  border-radius: 15px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+  will-change: transform;
+}
+
+/* Keyframes */
+@keyframes fadeSlideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-text {
+    font-size: 28px;
+  }
+
+  .hero-food-item img {
+    max-width: 140px;
+  }
+
+  .hero-food-items {
+    gap: 20px;
+    margin-top: 30px;
+  }
+}

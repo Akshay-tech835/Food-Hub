@@ -1,0 +1,264 @@
+.foodlist-container {
+  padding: 40px;
+  text-align: center;
+  position: relative;
+}
+
+.foodlist-title {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+
+.wishlist-icon {
+  position: absolute;
+  top: 20px;
+  right: 25px;
+  font-size: 24px;
+  color: red;
+  cursor: pointer;
+  opacity: 0; /* hidden by default */
+  transition: opacity 0.3s ease;
+  z-index: 1;
+}
+
+.food-card:hover .wishlist-icon, 
+.food-card:hover .eye-icon {
+  opacity: 1; /* show on hover */
+}
+
+
+/* --- Carousel wrapper --- */
+.carousel-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+  justify-content: center;
+}
+.zoom-img{
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s ease-in-out;
+}
+.carousel-wrapper {
+  overflow: hidden;
+  width: 1000px; /* 5 cards × 220px + 4 gaps × 20px */
+}
+
+.foodlist-grid {
+  display: flex;
+  gap: 40px;
+  transition: transform 0.6s ease-in-out;
+}
+
+/* --- Card styling --- */
+.food-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px;
+  width: 220px;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  text-align: left;
+  overflow: hidden;
+  position: relative;
+
+  /* FORCE no delay */
+  transition: none !important;
+  animation: none !important;
+}
+
+/* Hover: instant shadow (no animation) */
+.food-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  transition: none !important;
+  animation: none !important;
+}
+
+/* Food image */
+.food-card img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 10px;
+
+  /* disable all transitions */
+  transition: none !important;
+  animation: none !important;
+}
+
+/* Card text */
+.food-card h3 {
+  margin: 0px 0 10px;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;;
+}
+
+.food-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.4;
+  min-height: 40px;
+}
+
+/* ⭐ Rating */
+.food-rating {
+  font-size: 14px;
+  color: #ffa500;
+  margin: 8px 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.rating-number {
+  font-size: 13px;
+  color: #777;
+}
+
+/* 💰 Price + Quantity controls */
+.food-bottom {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.food-price {
+  font-weight: bold;
+  font-size: 18px;
+  color: #333;
+}
+
+/* Initial big + button */
+.food-add-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background-color: #28a745;
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.food-add-btn:hover {
+  background-color: #218838;
+  transform: scale(1.1);
+}
+
+/* Quantity controls */
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.quantity-controls button {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #28a745;
+  border-radius: 50%;
+  background: #fff;
+  color: #28a745;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.quantity-controls button:hover {
+  background: #28a745;
+  color: #fff;
+}
+
+.quantity-controls span {
+  min-width: 20px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* --- Carousel navigation buttons --- */
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 50%;
+  z-index: 2;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.carousel-btn:hover {
+  background: rgba(0, 0, 0, 0.8);
+  color: #007bff;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-btn.left {
+  left: 10px;
+}
+
+.carousel-btn.right {
+  right: 10px;
+}
+
+/* Pagination dots */
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+  gap: 8px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background: #bbb;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.dot:hover {
+  background: #ff6600;
+  transform: scale(1.2);
+}
+
+.dot.active {
+  background: #007bff;
+}
+
+/* Eye icon (left side) */
+.eye-icon {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.2s ease;
+}
+
+.eye-icon:hover {
+  transform: scale(1.2);
+  
+}

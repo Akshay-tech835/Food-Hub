@@ -1,0 +1,150 @@
+/* Container for the checkout page */
+.checkout-container {
+  padding: 50px;
+  text-align: center;
+  background: #f7f7f7;
+  min-height: auto;
+}
+
+/* Spacer for top */
+.checkout-space {
+  height: 40px;
+  padding-left: 55px;
+}
+
+/* Each food item card */
+.checkout-card {
+  max-width: 600px;
+  margin: 0 auto; /* spacing between cards */
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+   transition: box-shadow 0.3s ease;
+}
+.checkout-card + .checkout-card {
+  margin-top: 50px; /* Or whatever spacing looks best */
+}
+
+/* Image inside the card */
+.checkout-card img {
+  width: 200px;
+  height: 160px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Details of the food item */
+.checkout-details {
+  text-align: left;
+  flex: 1;
+}
+
+/* Food name */
+.checkout-details h3 {
+  margin: 0 auto 25px;
+  font-size: 22px;
+  color: #333;
+  
+}
+
+/* Description and price text */
+.checkout-details p {
+  margin: 10px 0 25px;
+  line-height: 1.2;
+  letter-spacing: 0.5px;
+  color: #555;
+}
+
+/* Individual item price */
+.checkout-price {
+  font-weight: bold;
+  font-size: 18px;
+  color: #ff9800 !important;
+}
+
+/* Grand total container */
+.checkout-total {
+  
+  display: inline-block;
+  margin-top: 50px; 
+  margin-bottom: 50px;/* center below cards */
+  padding: 20px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-align: center; /* center the total and button */
+   transition: box-shadow 0.3s ease;
+}
+.checkout-total.single-item {
+  margin-top: 30px;
+  margin-bottom: 30px; /* 👈 Fixes the extra space you’re seeing */
+}
+
+/* Grand total heading */
+.checkout-total h3 {
+  margin: 0 0 15px 0;
+  font-size: 20px;
+  color: #333;
+}
+
+/* Proceed to pay button */
+.checkout-btn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #ff9800;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.checkout-heading {
+  font-size: 24px;
+  margin-bottom: 30px; /* Spacing before the empty message */
+}
+
+.empty-msg {
+  font-size: 18px;
+  color: #777;
+}
+
+.remove-btn {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 12px 20px !important;
+  margin-top: 8px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 16px !important;
+}
+
+.remove-btn:hover {
+  background-color: #e60000;
+}
+
+
+
+/* Button hover effect */
+.checkout-btn:hover {
+  background: linear-gradient(90deg,#ff9800,#ff5722);
+}
+
+.checkout-card:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* stronger shadow on hover */
+}
+.checkout-total:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+}
+.zoom-img{
+  width: 100%;
+  height: auto;
+  transition: transform 0.3s ease-in-out;
+}
+.zoom-img:hover {
+  transform: scale(1.1); /* Zooms in by 10% */
+}

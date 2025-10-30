@@ -1,0 +1,158 @@
+.food-details {
+  max-width: 300px;
+  
+  margin: 50px auto 50px;
+  padding: 20px;
+  border-radius: 12px;
+  background: #fff;
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+}
+
+.food-details:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.food-img-container {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.food-details-img {
+  width: 100%;
+  max-width: 280px;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+.head-sp{
+    padding-top: 5px;
+}
+
+.food-img-container:hover .food-details-img {
+  transform: scale(1.08);
+}
+
+/* Wishlist Heart */
+.wishlist-icon {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  font-size: 26px;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.food-img-container:hover .wishlist-icon {
+  opacity: 1;
+}
+
+.wishlist-icon.active {
+  opacity: 1;
+}
+
+/* Rating */
+.food-rating {
+  font-size: 18px;
+  color: #ff9800;
+  font-weight: 600;
+  margin: 12px 0 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+}
+
+.food-rating .rating-number {
+  font-size: 16px;
+  color: #555;
+  font-weight: 500;
+  margin-left: 6px;
+}
+
+/* Description */
+.food-desc {
+  font-size: 16px;
+  color: #555;
+  margin: 10px 0;
+}
+
+/* Price */
+.food-price {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 10px 0 20px;
+}
+
+/* Add to Cart */
+.add-cart-btn {
+  padding: 12px 20px;
+  border: 2px solid #f44336;
+  border-radius: 8px;
+  background: #f44336;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-cart-btn:hover {
+  background: #d32f2f;
+}
+
+/* Quantity Controls */
+.quantity-control {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.quantity {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Circle buttons for + and - */
+.circle-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 42px;
+  height: 42px;
+  font-size: 22px;
+  font-weight: bold;
+  border: 2px solid #4caf50;
+  border-radius: 50%;
+  background: transparent;
+  color: #4caf50;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.circle-btn:hover {
+  background: #4caf50;
+  color: #fff;
+}
+
+/* Checkout */
+.checkout-btn {
+  margin-top: 20px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #ff9800;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.checkout-btn:hover {
+  background: #e68900;
+}
