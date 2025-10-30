@@ -158,6 +158,7 @@ import Enchiladas from "./mexican/Enchiladas.jpg";
 
 // ✅ Beverages
 import lime from "./beverages/lime.jpg";
+import bev from "./beverages/bev.jpg";
 import mint from "./beverages/mint.jpg";
 import wa from "./beverages/wa.jpg";
 import blue from "./beverages/blue.jpg";
@@ -336,6 +337,7 @@ panakam,
 cane,
 jaljeera,
 badam,
+bev,
   },
 };
 
